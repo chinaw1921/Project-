@@ -1,0 +1,21 @@
+def unit_converter():
+    print("Simple Unit Converter")
+    print("1. Celsius to Fahrenheit")
+    print("2. Meters to Feet")
+    
+    choice = input("Choose 1 or 2: ")
+    
+    value = float(input("Enter the value you want to convert: "))
+    
+    if choice == "1":
+        result = (value * 9/5) + 32
+        print("The temperature in Fahrenheit is:", result)
+    
+    elif choice == "2":
+        result = value * 3.28084
+        print("The length in Feet is:", result)
+    
+    else:
+        print("Invalid choice. Please select 1 or 2.")
+
+unit_converter()
